@@ -16,7 +16,6 @@ The design separates control logic from data manipulation:
 ## Simulation Results
 Verified in **AMD Vivado XSim** using a self-checking Verilog testbench (`tb/GCD_testbench.v`) covering general, divisible, co-prime, and equal input pairs:
 
-```text
 [PASS] GCD(143, 78) = 13 (Expected: 13) at T=96000
 [PASS] GCD(48, 18) = 6 (Expected: 6) at T=176000
 [PASS] GCD(100, 25) = 25 (Expected: 25) at T=246000
