@@ -36,3 +36,6 @@ All tests completed.
 │   └── GCD_testbench.v
 └── docs/
     └── waveform.png
+    └── CONTROL_UNIT.png 
+    └── GCD_Schematic.png
+    └── GCD_Datapath.png
