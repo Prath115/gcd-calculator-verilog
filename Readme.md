@@ -13,6 +13,17 @@ The design separates control logic from data manipulation:
   * Synchronous FSM (`S0`–`S5` + `S_CMP`) with synchronous reset
   * Latch-free combinational output logic (`always @(*)`)
 
+## Simulation Results
+Verified in **AMD Vivado XSim** using a self-checking Verilog testbench (`tb/GCD_testbench.v`) covering general, divisible, co-prime, and equal input pairs:
+
+```text
+[PASS] GCD(143, 78) = 13 (Expected: 13) at T=96000
+[PASS] GCD(48, 18) = 6 (Expected: 6) at T=176000
+[PASS] GCD(100, 25) = 25 (Expected: 25) at T=246000
+[PASS] GCD(17, 13) = 1 (Expected: 1) at T=356000
+[PASS] GCD(55, 55) = 55 (Expected: 55) at T=396000
+All tests completed.
+
 ## Directory Structure
 ```text
 ├── rtl/
